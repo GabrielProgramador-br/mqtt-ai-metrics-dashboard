@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.venv
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker / runtime data
+dados_metricas_grupo3/*.db
+dados_mosquitto_grupo3/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+*.tmp

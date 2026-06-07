@@ -1,0 +1,13 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements-api-grupo3.txt .
+
+RUN pip install --no-cache-dir -r requirements-api-grupo3.txt
+
+COPY api_mqtt_grupo3.py .
+
+EXPOSE 8000
+
+CMD ["uvicorn", "api_mqtt_grupo3:app", "--host", "0.0.0.0", "--port", "8000"]
